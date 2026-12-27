@@ -37,10 +37,9 @@ namespace Registry {
 }
 
 namespace Runner {
-    export function run({ inputFile, parts }: Puzzle): void {
-        const input = Bun.file(inputFile)
+    export function run({ parts }: Puzzle): void {
         parts.forEach(async (part, index) => {
-            console.log(`Part ${index + 1}: ${await part(input)}`)
+            console.log(`Part ${index + 1}: ${await part()}`)
         })
     }
 }
