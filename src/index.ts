@@ -1,1 +1,0 @@
-export * from './puzzles/day-1.ts'
