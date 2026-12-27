@@ -39,7 +39,9 @@ namespace Registry {
 namespace Runner {
     export function run({ parts }: Puzzle): void {
         parts.forEach(async (part, index) => {
+            const start = Bun.nanoseconds()
             console.log(`Part ${index + 1}: ${await part()}`)
+            console.log("TIME : ", ((Bun.nanoseconds() - start)/1e6).toFixed(3), 'ms')
         })
     }
 }

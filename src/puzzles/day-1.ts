@@ -23,11 +23,10 @@ export const day1 = {
                     counter.set(line, (counter.get(line) ?? 0) + 1)
                 })
             }
-            const top3 = [...counter.entries()]
+            return [...counter.entries()]
                         .sort((a, b) => b[1] - a[1])
-                        .slice(0, 3);
-                        
-            return top3.reduce((acc, curr) => acc * Number(curr[0]) , 1)
+                        .slice(0, 3)
+                        .reduce((acc, curr) => acc * Number(curr[0]) , 1)
 
         },
         async () => {
