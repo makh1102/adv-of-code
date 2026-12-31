@@ -5,9 +5,9 @@
   "private": true,
   "scripts": {
     "typecheck": "bun check",
-    "build": " bun compile --asset data/*",
+    "build": " bun compile --asset data/* --outfile adv-of-code",
     "dev": "bun run index.ts",
-    "exec": "bun run build && ./adv-of-code"
+    "exec": "./adv-of-code"
   },
   "devDependencies": {
     "@types/bun": "latest"
