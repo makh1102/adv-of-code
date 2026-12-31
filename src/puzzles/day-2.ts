@@ -1,4 +1,3 @@
-import { keyof } from 'zod';
 import type { Puzzle } from '../puzzle.ts'
 
 const input = new URL('../../data/day2.txt', import.meta.url);
