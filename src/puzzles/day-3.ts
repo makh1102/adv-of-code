@@ -2,10 +2,10 @@ import type { Puzzle } from '../puzzle.ts'
 
 const input = new URL('../../data/day3.txt', import.meta.url);
 
-export const day2 = {
-    day: 2,
+export const day3 = {
+    day: 3,
     year: 2026,
-    inputFile: input,
+    inputFile: new URL('../../data/day3.txt', import.meta.url),
     parts: [
         async () => {
             return 0;
